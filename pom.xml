@@ -68,9 +68,9 @@ limitations under the License.
   <!-- To update properties versions to latest versions ignoring alpha, beta, milestone and release candidates use: -->
   <!-- mvn versions:update-properties -Dmaven.version.ignore='(?i).*-(alpha|beta|m|rc)([-. ]?\d+)?' -DgenerateBackupPoms=false -->
   <properties>
+    <google.java.format.version>1.34.1</google.java.format.version>
     <hadoop.version>3.4.2</hadoop.version>
     <javaVersion>21</javaVersion>
-    <palantir.java.format.version>2.86.0</palantir.java.format.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <spotless.version>3.2.1</spotless.version>
     <tez.version>1.0.0-SNAPSHOT</tez.version>
@@ -169,10 +169,10 @@ limitations under the License.
         <version>${spotless.version}</version>
         <configuration>
           <java>
-            <palantirJavaFormat>
-              <version>${palantir.java.format.version}</version>
-              <style>PALANTIR</style>
-            </palantirJavaFormat>
+            <googleJavaFormat>
+              <version>${google.java.format.version}</version>
+              <style>GOOGLE</style>
+            </googleJavaFormat>
             <removeUnusedImports/>
             <importOrder/>
             <licenseHeader>
