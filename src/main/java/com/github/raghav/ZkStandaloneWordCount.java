@@ -73,9 +73,9 @@ public class ZkStandaloneWordCount extends Configured implements Tool {
 
     var tezConf = new TezConfiguration(getConf());
 
-    //        tezConf.set(TezConfiguration.TEZ_FRAMEWORK_MODE, "STANDALONE_ZOOKEEPER");
-    //        tezConf.set(TezConfiguration.TEZ_AM_ZOOKEEPER_QUORUM, ZK_ADDRESS);
-    //        tezConf.set(TezConfiguration.TEZ_AM_CURATOR_SESSION_TIMEOUT, "30000ms");
+    tezConf.set(TezConfiguration.TEZ_FRAMEWORK_MODE, "STANDALONE_ZOOKEEPER");
+    tezConf.set(TezConfiguration.TEZ_AM_ZOOKEEPER_QUORUM, ZK_ADDRESS);
+    tezConf.set(TezConfiguration.TEZ_AM_CURATOR_SESSION_TIMEOUT, "30000ms");
     tezConf.setBoolean(TezConfiguration.TEZ_LOCAL_MODE, false);
 
     var fs = FileSystem.get(tezConf);
